@@ -134,7 +134,7 @@ reproducible offline and in CI.
   a trained injection classifier, structured tool schemas, and human approval
   for irreversible actions.
 
-Built by Ashwitha Bathini. Collaborator: Shajahan Mohammed — engineering review and validation.
+Built by Ashwitha Bathini.
 
 ## License
 
